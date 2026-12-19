@@ -1,10 +1,10 @@
 # Tuyulku
 
-Pengelola banyak akun Muse dalam satu aplikasi Android. Tambahkan tuyul sebanyak yang kamu mau, login sekali di tiap tuyul, pindah akun satu ketuk tanpa logout-login bergantian. Kredit Mingguan dan Tambahan tiap tuyul terbaca di monitor kuota.
+Pengelola banyak akun Muse dalam satu aplikasi Android dan Mac. Tambahkan tuyul sebanyak yang kamu mau, login sekali di tiap tuyul, pindah akun satu ketuk tanpa logout-login bergantian. Kredit Mingguan dan Tambahan tiap tuyul terbaca di monitor kredit, lengkap dengan grafik bar horizontal untuk dua-duanya.
 
 ## Unduh
 
-APK resmi ada di halaman [Releases](https://github.com/awabarrosyid/tuyulku-releases/releases). Unduh versi terbaru, lalu instal. Kalau Play Protect memperingatkan aplikasi belum dikenal, ketuk **Detail selengkapnya**, lalu **Instal tetap**.
+Aplikasi resmi ada di halaman [Releases](https://github.com/awabarrosyid/tuyulku-releases/releases): APK untuk Android dan zip aplikasi untuk Mac. Kalau Play Protect atau macOS memperingatkan aplikasi belum dikenal, ikuti catatan di halaman rilis.
 
 ## Update
 
